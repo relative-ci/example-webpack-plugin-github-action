@@ -39,7 +39,7 @@
     "webpack-dev-server": "^6.0.0"
   },
   "dependencies": {
-    "@ant-design/pro-components": "2.8.10",
+    "@ant-design/pro-components": "3.0.0",
     "antd": "5.29.3",
     "classnames": "2.5.1",
     "core-js": "3.52.0",
